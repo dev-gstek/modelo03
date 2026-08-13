@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
             
             // Format WhatsApp Message
             const message = `Olá, gostaria de solicitar um orçamento de energia solar.%0A%0A*Nome:* ${name}%0A*E-mail:* ${email}%0A*Telefone:* ${phone}%0A*Valor médio da conta:* ${bill}`;
-            const whatsappNumber = "5562996039898";
+            const whatsappNumber = "5562999389229";
             const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
             
             // Disable button and show loading
